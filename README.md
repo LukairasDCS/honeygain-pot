@@ -20,7 +20,7 @@ O script **não gera tráfego**: o pot só libera depois que você atinge a meta
 ## Uso
 
 ```bash
-git clone https://github.com/SEU_USUARIO/honeygain-pot.git
+git clone https://github.com/lukairasDCS/honeygain-pot.git
 cd honeygain-pot
 cp .env.example .env   # Windows: copy .env.example .env
 ```
