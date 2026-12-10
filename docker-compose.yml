@@ -1,0 +1,9 @@
+services:
+  honeygain-pot:
+    build: .
+    restart: unless-stopped
+    environment:
+      HG_EMAIL: ${HG_EMAIL}
+      HG_PASSWORD: ${HG_PASSWORD}
+      CHECK_EVERY_MIN: 180
+      TZ: America/Fortaleza
